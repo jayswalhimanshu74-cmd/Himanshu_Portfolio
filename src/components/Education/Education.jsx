@@ -50,9 +50,6 @@ const Education = () => {
                 {edu.period}
               </span>
               <span className="px-3 py-1 bg-surface-container-high border border-surface-variant text-primary-container font-technical text-xs font-semibold rounded-full">
-                CGPA: {edu.cgpa || '8.37 / 10'}
-              </span>
-              <span className="px-3 py-1 bg-surface-container-high border border-surface-variant text-primary-container font-technical text-xs font-semibold rounded-full">
                 CGPA: {edu.cgpa || '8.34 / 10'}
               </span>
               <span className="text-on-surface-variant font-technical text-xs">
